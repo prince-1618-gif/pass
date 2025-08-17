@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <!-- Ensures compatibility with IE browsers -->
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <!-- Responsive design for all devices -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- Link to external CSS file -->
+        <link rel="stylesheet" href="style.css" />
+        <!-- Google Material Icons for UI icons -->
+        <link
+            href="https://fonts.googleapis.com/icon?family=Material+Icons"
+            rel="stylesheet"
+        />
+
+        <title>Password Generator | JavaScript Project</title>
+    </head>
+    <body>
+        <div class="container">
+            <!-- Main heading -->
+            <h1>Password Generator</h1>
+
+            <!-- Password display and copy icon -->
+            <div class="inputBox">
+                <!-- Disabled input to show generated password -->
+                <input type="text" class="passBox" id="passBox" disabled />
+                <!-- Icon to copy password to clipboard -->
+                <span class="material-icons" id="copyIcon">content copy</span>
+            </div>
+
+            <!-- Slider to select password length -->
+            <input type="range" min="1" max="30" value="8" id="inputSlider" />
+
+            <!-- Display selected password length -->
+            <div class="row">
+                <p>Password Length</p>
+                <span id="sliderValue"></span>
+            </div>
+
+            <!-- Option to include lowercase letters -->
+            <div class="row">
+                <label for="lowercase">Include Lowercase Letters (a-z)</label>
+                <input type="checkbox" name="lowercase" id="lowercase" checked/>
+            </div>
+
+            <!-- Option to include uppercase letters -->
+            <div class="row">
+                <label for="uppercase">Include Uppercase Letters (A-Z)</label>
+                <input type="checkbox" name="uppercase" id="uppercase" checked/>
+            </div>
+
+            <!-- Option to include numbers -->
+            <div class="row">
+                <label for="numbers">Include Numbers (0-9)</label>
+                <input type="checkbox" name="numbers" id="numbers" checked/>
+            </div>
+
+            <!-- Option to include symbols -->
+            <div class="row">
+                <label for="symbols">Include Symbols (@-*)</label>
+                <input type="checkbox" name="symbols" id="symbols" checked/>
+            </div>
+
+            <!-- Button to generate password -->
+            <button type="button" class="genBtn" id="genBtn">
+                Generate Password
+            </button>
+        </div>
+
+        <!-- Link to external JavaScript file -->
+        <script src="script.js"></script>
+    </body>
+</html>
